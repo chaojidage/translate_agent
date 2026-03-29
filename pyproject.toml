@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-agent"
+version = "0.1.0"
+description = "Generate bilingual subtitles from local video files."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Open Source Contributors" }]
+dependencies = [
+  "faster-whisper>=1.1.0",
+  "openai>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.scripts]
+subtitle-agent = "subtitle_agent.cli:main"
+
+[tool.setuptools]
+packages = ["subtitle_agent"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
