@@ -2,6 +2,10 @@
 
 [English](./README.md) | [Chinese / 简体中文](./README.zh-CN.md)
 
+[![CI](https://github.com/chaojidage/translate_agent/actions/workflows/ci.yml/badge.svg)](https://github.com/chaojidage/translate_agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+
 Generate bilingual subtitle files from local videos with a local transcription step and a pluggable translation backend.
 
 ## What It Does

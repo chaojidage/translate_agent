@@ -2,6 +2,10 @@
 
 [English](./README.md) | [Chinese / 简体中文](./README.zh-CN.md)
 
+[![CI](https://github.com/chaojidage/translate_agent/actions/workflows/ci.yml/badge.svg)](https://github.com/chaojidage/translate_agent/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+![Python](https://img.shields.io/badge/Python-3.11%2B-blue)
+
 通过本地转录和可插拔翻译后端，从本地视频生成双语字幕文件。
 
 ## 项目作用
